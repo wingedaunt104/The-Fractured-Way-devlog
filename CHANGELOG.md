@@ -1,6 +1,39 @@
 # The Fractured Way - Changelog
 
 This file tracks development milestones, gameplay systems, improvements, and fixes made during the development of The Fractured Way.
+## December 4, 2026
+
+### Added
+
+- **Flaming Rock Destruction System:** Developed a custom Chaos destruction system for the blue-flaming rock projectile, building upon the existing reusable C++ and Blueprint framework.
+- **Custom Geometry Collection:** Created `GC_RockProjectile_Flames` using the working rock destruction asset, with a revised fracture pattern producing fewer, larger stone fragments.
+- **Enhanced Explosion Physics:** Duplicated the original rock explosion field into `BP_RockExplosionField_Flames`, allowing stronger outward fragment forces independent of standard rock projectiles.
+- **Dedicated Destruction Blueprint:** Created `BP_ProjectileDestruction_Flames_Fixed` to handle the flaming projectile's Chaos destruction and specialized explosion physics.
+
+### Improved
+
+- **Fragment Size & Scattering:** Reduced the fracture count from 18 to approximately 7 larger pieces and increased radial explosion force for more powerful debris scattering.
+- **Destruction Positioning:** Corrected Geometry Collection transform offsets and refined uniform scaling to align shattered fragments with the projectile's impact location.
+- **Projectile System Reusability:** Preserved the original rock and ruin column destruction systems while establishing independent destruction settings for the Flaming Rock.
+
+### Fixed
+
+- Resolved Chaos fragments teleporting away from the projectile's impact location.
+- Fixed destruction meshes appearing at incorrect positions due to Geometry Collection offsets.
+- Corrected unnatural fragment behavior through transform adjustments and uniform scaling.
+- Resolved Blueprint execution errors involving the explosion field's `CE Trigger` target.
+- Fixed inconsistent fracture sizing and restored reliable destruction behavior.
+
+### Completed
+
+- **Flaming Rock Chaos Destruction:** Functional impact-triggered fracturing with larger fragments, corrected positioning, and stronger outward explosion forces.
+
+### In Progress
+
+- **Smoky-Blue Explosion VFX:** Planning a larger Niagara explosion featuring blue energy, dense smoke, and an expanding shockwave.
+- **Audio & Camera Shake:** Developing heavier explosion audio and more violent distance-based camera reactions.
+- **Area Damage & Knockback:** Planning a lethal explosion radius and stronger ragdoll knockback.
+- **Performance Testing:** Preparing to evaluate simultaneous explosions, debris physics, and particle performance.
 
 ## **November 2026**
 
