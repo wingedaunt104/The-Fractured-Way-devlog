@@ -1,6 +1,53 @@
 # The Fractured Way - Changelog
 
 This file tracks development milestones, gameplay systems, improvements, and fixes made during the development of The Fractured Way.
+I'd put this directly above your December 4th entry.
+
+## December 18–19, 2026
+
+### Added
+
+- **Gold Rock Projectile:** Developed a new projectile variant featuring a metallic gold exterior, dedicated destruction behavior, and a multi-stage explosion sequence.
+- **Custom Gold Explosion VFX:** Created `NS_TFW_GoldRockBurst`, a multilayer Niagara explosion featuring a central energy flash, animated golden wisps, outward energy streaks, an expanding spherical energy ring, glowing crystal shards, and sparks.
+- **Secondary Explosion System:** Created `NS_TFW_GoldRockBurst_Secondary` with independently configured particle counts, visual effects, and explosion scaling.
+- **Randomized Explosion Controller:** Developed `BP_GoldExplosionController` to coordinate three sequential explosions with randomized left and right spawn order, configurable distances, and independent timing controls.
+- **Custom Gold Materials:** Developed emissive materials for golden sparks, crystal fragments, animated explosion flipbooks, and molten gold surfaces.
+- **Physics-Based Crystal Shards:** Integrated eight different 3D shard meshes with randomized scaling, orientation, rotation speed, velocity, gravity, drag, and collision-based destruction.
+- **Gold Rock Chaos Destruction:** Created `GC_TFW_GoldRock`, a dedicated Geometry Collection containing 22 fractured pieces for physical rock destruction.
+- **Dedicated Destruction Blueprint:** Developed `BP_ProjectileDestruction_Gold` to integrate the gold explosion controller with the existing Chaos destruction, camera shake, audio, and player knockback framework.
+
+### Improved
+
+- **Explosion Visual Fidelity:** Combined animated 8×8 flipbook textures, emissive materials, and layered particle systems to create a more detailed magical explosion.
+- **Particle Behavior:** Implemented dynamic heat parameters that reduce shard brightness over their lifespan, alongside randomized movement and natural rotational variation.
+- **Explosion Timing & Variation:** Configured the primary explosion to trigger immediately, followed by randomized secondary explosions at 1.5 and 2.0 seconds after impact.
+- **Projectile System Reusability:** Extended the existing projectile destruction framework to support independent gold rock behavior while preserving the original projectile variants.
+- **Debris Management:** Implemented collision-based Niagara shard removal and retained automatic Chaos debris cleanup.
+
+### Fixed
+
+- Resolved Niagara shards remaining stationary after spawning.
+- Corrected explosion flipbooks displaying entire texture sheets instead of individual animation frames.
+- Resolved Niagara velocity module dependency errors.
+- Fixed crystal shards remaining visible after colliding with environmental surfaces.
+- Corrected inconsistent shard orientation and unnatural uniform rotation.
+- Resolved Blueprint spawn transform configuration errors during explosion controller integration.
+
+### Completed
+
+- **Primary Gold Explosion VFX:** Completed all six Niagara emitter layers, including the core flash, wisps, energy streaks, energy ring, crystal shards, and sparks.
+- **Secondary Explosion VFX:** Completed a smaller, visually distinct secondary explosion variant.
+- **Randomized Explosion Sequencing:** Successfully tested staggered explosion timing and randomized side selection independently.
+- **Gold Projectile Integration:** Connected the dedicated destruction Blueprint and explosion controller to the gold projectile variant.
+
+### In Progress
+
+- **Secondary Explosion Gameplay:** Implementing independent player knockback, proximity-based camera shake, and spatial explosion audio for both secondary explosions.
+- **Dodge Integration:** Ensuring secondary explosions respect the player's dodge invincibility frames.
+- **Destruction Material Refinement:** Investigating molten gold material rendering on fractured interior surfaces.
+- **Gameplay Balancing:** Refining explosion distances, knockback strength, reaction windows, and hazard difficulty.
+- **Performance & Stability Testing:** Evaluating simultaneous Niagara explosions, Chaos debris simulation, repeated projectile impacts, and overall frame-time stability.
+- **Projectile Validation:** Continuing in-game testing of gold rock destruction positioning, collision behavior, and explosion sequencing.
 ## December 4, 2026
 
 ### Added
