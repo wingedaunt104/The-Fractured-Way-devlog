@@ -70,7 +70,8 @@ Different projectile variants use independently configured fracture patterns and
 
 This was particularly important when working with projectiles of significantly different shapes and sizes, such as rocks and large ruin columns.
 
-<img width="1280" height="683" alt="GC_Fractured" src="https://github.com/user-attachments/assets/e7ba1ee0-9402-49b1-9852-0886a866bfaf" />  <img width="1280" height="679" alt="GC_Intact" src="https://github.com/user-attachments/assets/bf8d64f8-1d50-47e0-866a-2b9ad4477b72" />
+ <img width="1280" height="679" alt="GC_Intact" src="https://github.com/user-attachments/assets/bf8d64f8-1d50-47e0-866a-2b9ad4477b72" /> <img width="1280" height="683" alt="GC_Fractured" src="https://github.com/user-attachments/assets/e7ba1ee0-9402-49b1-9852-0886a866bfaf" />   
+*The Gold Rock Geometry Collection before and after adjusting the fracture preview in Unreal Engine's Fracture Mode. The collection consists of 22 individual fragments, with a custom emissive molten gold material applied to the internal fracture surfaces.*
 
 
 
