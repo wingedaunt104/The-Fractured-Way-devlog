@@ -1,8 +1,42 @@
 # The Fractured Way - Changelog
 
 This file tracks development milestones, gameplay systems, improvements, and fixes made during the development of The Fractured Way.
-I'd put this directly above your December 4th entry.
 
+## December 20, 2026
+
+### Added
+
+- **Secondary Explosion Gameplay:** Implemented `TriggerSecondaryExplosion` within `BP_GoldExplosionController`, allowing both secondary explosions to independently detect and affect nearby players.
+- **Secondary Explosion Kill Radius:** Implemented a 100-unit lethal radius and a 200-unit knockback detection radius for both secondary explosions.
+- **Directional Ragdoll Physics:** Integrated directional death impulses that launch the player's ragdoll away from the secondary explosion's origin.
+- **Dodge Invincibility Frames:** Implemented animation-driven invincibility frames using a `DodgeIFrames` Montage Notify Window and an `IsInvincible` Boolean within `BP_ThirdPersonCharacter`.
+- **Custom Gold Explosion Audio:** Integrated a dedicated primary explosion sound and two distinct secondary energy explosion sounds.
+- **Randomized Secondary Audio:** Developed `SC_GoldExplosion_Secondary` using randomized sound selection and pitch modulation to reduce repetitive audio.
+- **Spatial Audio System:** Created independent sound attenuation assets for primary and secondary explosions, supporting directional stereo panning and distance-based volume reduction.
+- **Secondary Camera Shake:** Developed a dedicated Perlin Noise camera shake featuring reduced amplitude, increased frequency, and a shorter duration for secondary explosions.
+
+### Improved
+
+- **Explosion Visual Readability:** Removed the expanding energy ring from secondary explosions to distinguish them from the primary impact and reduce visual clutter.
+- **Explosion Audio Range:** Configured primary explosions to remain audible up to 50 meters and secondary explosions up to 30 meters.
+- **Gameplay Feedback:** Differentiated primary and secondary explosions through independent audio, camera shake, visual effects, and knockback intensity.
+- **Player Collision Accuracy:** Adjusted lethal distance calculations to account for the player's capsule half-height, measuring proximity from the player's feet.
+- **Dodge Mechanics:** Integrated precise animation-based immunity windows into secondary explosion detection, rewarding correctly timed dodges.
+- **Gameplay Balancing:** Refined secondary explosion kill distance, directional knockback strength, and upward launch velocity.
+
+### Fixed
+
+- Corrected inaccurate lethal radius calculations caused by measuring distance from the center of the player's collision capsule.
+- Prevented secondary explosions from applying knockback or death effects during active dodge invincibility frames.
+- Added invincibility resets upon dodge animation completion and interruption to prevent persistent player immunity.
+
+### Completed
+
+- **Gold Rock Projectile:** Completed the multi-stage projectile hazard, including Chaos destruction, randomized secondary explosions, custom Niagara VFX, directional knockback, lethal proximity detection, and automatic cleanup.
+- **Gold Explosion Audio:** Completed primary and randomized secondary explosion audio with independent spatialization and distance attenuation.
+- **Dynamic Camera Feedback:** Completed independent, proximity-based camera shake effects for all three explosion stages.
+- **Dodge Invincibility System:** Successfully implemented and tested animation-driven invincibility against secondary gold explosions.
+- **Gameplay & Performance Testing:** Completed gameplay balancing, visual refinement, and performance testing for the Gold Rock projectile.
 ## December 18–19, 2026
 
 ### Added
@@ -48,6 +82,7 @@ I'd put this directly above your December 4th entry.
 - **Gameplay Balancing:** Refining explosion distances, knockback strength, reaction windows, and hazard difficulty.
 - **Performance & Stability Testing:** Evaluating simultaneous Niagara explosions, Chaos debris simulation, repeated projectile impacts, and overall frame-time stability.
 - **Projectile Validation:** Continuing in-game testing of gold rock destruction positioning, collision behavior, and explosion sequencing.
+  
 ## December 4, 2026
 
 ### Added
