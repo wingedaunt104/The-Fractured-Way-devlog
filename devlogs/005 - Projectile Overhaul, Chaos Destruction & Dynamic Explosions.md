@@ -33,6 +33,7 @@ Individual projectile variants can then be configured through Blueprints, allowi
 This approach gives me greater flexibility when designing hazards for future levels while maintaining a consistent underlying framework.
 
 <img width="1280" height="635" alt="image" src="https://github.com/user-attachments/assets/0460ff71-bd7c-40bd-887b-91dea26e98ff" />
+
 *An example of the C++ collision response logic in ProjectileToLaunch.cpp, demonstrating how projectile impacts calculate directional knockback for characters and apply physical impulses to physics-simulated objects.*
 
 ### Distance-Based Projectile Activation
