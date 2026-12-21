@@ -101,11 +101,6 @@ I also implemented automatic debris cleanup to prevent destroyed projectiles fro
 - Standard Ruin Column: https://github.com/user-attachments/assets/1f24aaa6-73bc-4df4-be6e-16c1bfd455fa
 *The Standard Ruin Column shattering on impact, demonstrating Chaos-based fracturing, physics-driven debris scattering, and Niagara dust effects.*
 
-- Flaming Ruin Column
- 
-
-https://github.com/user-attachments/assets/5e22bd73-fe73-42ab-98a4-84b982bc100b
-
-
-
+- Flaming Ruin Column: https://github.com/user-attachments/assets/5e22bd73-fe73-42ab-98a4-84b982bc100b
+  *The Flaming Ruin Column shattering on impact, combining the Standard Ruin Column’s Chaos destruction and debris physics with the Flaming Rock’s blue flame explosion effects.*
 - Gold Rock
