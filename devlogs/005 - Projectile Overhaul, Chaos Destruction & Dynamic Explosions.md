@@ -96,7 +96,8 @@ I also implemented automatic debris cleanup to prevent destroyed projectiles fro
 ## Projectile Variants
 - Standard Rock: https://github.com/user-attachments/assets/6887c80c-796c-4c74-adab-8f98af4b1bd9 
   *The Standard Rock projectile shattering on impact, demonstrating Chaos-based destruction, outward debris scattering, Niagara dust effects, and knockback physics.*
-- Flaming Rock
+- Flaming Rock: https://github.com/user-attachments/assets/e35f90a2-ea12-4950-98eb-8954d48fd1da
+  *The Flaming Rock projectile exploding on impact, featuring blue flame effects, larger fractured stone fragments, and stronger outward explosion forces.*
 - Standard Ruin Column: https://github.com/user-attachments/assets/1f24aaa6-73bc-4df4-be6e-16c1bfd455fa
 *The Standard Ruin Column shattering on impact, demonstrating Chaos-based fracturing, physics-driven debris scattering, and Niagara dust effects.*
 
