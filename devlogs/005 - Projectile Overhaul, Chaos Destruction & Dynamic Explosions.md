@@ -12,12 +12,6 @@ To accomplish this, I developed a reusable projectile destruction framework usin
 
 The system currently supports five projectile variants, each with its own visual appearance, destruction behavior, and gameplay characteristics.
 
-- Standard Rock
-- Flaming Rock
-- Standard Ruin Column
-- Flaming Ruin Column
-- Gold Rock
-
 The overhaul also introduced physics-based destruction, directional ragdoll reactions, proximity-based knockback, dynamic camera shake, spatial audio, and animation-driven dodge invincibility frames.
 
 ## Building the Projectile Framework
@@ -95,5 +89,10 @@ During development, I experimented with different fracture counts, fragment size
 Higher fracture counts produced more individual pieces, increasing the amount of physics simulation required during each impact. Larger fragments also produced a stronger sense of weight when scattered across the environment.
 
 I adjusted these properties individually for different projectile variants to achieve the desired destruction behavior.
-
+## Projectile Variants
+- Standard Rock
+- Flaming Rock
+- Standard Ruin Column
+- Flaming Ruin Column
+- Gold Rock
 I also implemented automatic debris cleanup to prevent destroyed projectiles from continuously accumulating physics objects throughout a level, particularly in areas where multiple projectile spawners are active simultaneously.
