@@ -94,7 +94,7 @@ I adjusted these properties individually for different projectile variants to ac
 I also implemented automatic debris cleanup to prevent destroyed projectiles from continuously accumulating physics objects throughout a level, particularly in areas where multiple projectile spawners are active simultaneously.
 
 ## Projectile Variants
-- Standard Rock: https://github.com/user-attachments/assets/6887c80c-796c-4c74-adab-8f98af4b1bd9
+- Standard Rock: https://github.com/user-attachments/assets/6887c80c-796c-4c74-adab-8f98af4b1bd9 
   *The Standard Rock projectile shattering on impact, demonstrating Chaos-based destruction, outward debris scattering, Niagara dust effects, and knockback physics.*
 - Flaming Rock
 - Standard Ruin Column: https://github.com/user-attachments/assets/1f24aaa6-73bc-4df4-be6e-16c1bfd455fa
