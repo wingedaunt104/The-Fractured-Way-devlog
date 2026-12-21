@@ -89,10 +89,16 @@ During development, I experimented with different fracture counts, fragment size
 Higher fracture counts produced more individual pieces, increasing the amount of physics simulation required during each impact. Larger fragments also produced a stronger sense of weight when scattered across the environment.
 
 I adjusted these properties individually for different projectile variants to achieve the desired destruction behavior.
+I also implemented automatic debris cleanup to prevent destroyed projectiles from continuously accumulating physics objects throughout a level, particularly in areas where multiple projectile spawners are active simultaneously.
+
 ## Projectile Variants
 - Standard Rock
+  
+
+https://github.com/user-attachments/assets/1f24aaa6-73bc-4df4-be6e-16c1bfd455fa
+*The Standard Ruin Column shattering on impact, demonstrating Chaos-based fracturing, physics-driven debris scattering, and Niagara dust effects.*
+
 - Flaming Rock
 - Standard Ruin Column
 - Flaming Ruin Column
 - Gold Rock
-I also implemented automatic debris cleanup to prevent destroyed projectiles from continuously accumulating physics objects throughout a level, particularly in areas where multiple projectile spawners are active simultaneously.
