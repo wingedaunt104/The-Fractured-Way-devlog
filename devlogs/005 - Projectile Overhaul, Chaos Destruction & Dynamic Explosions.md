@@ -73,6 +73,15 @@ This was particularly important when working with projectiles of significantly d
  <img width="1280" height="679" alt="GC_Intact" src="https://github.com/user-attachments/assets/bf8d64f8-1d50-47e0-866a-2b9ad4477b72" /> <img width="1280" height="683" alt="GC_Fractured" src="https://github.com/user-attachments/assets/e7ba1ee0-9402-49b1-9852-0886a866bfaf" />   
 *The Gold Rock Geometry Collection before and after adjusting the fracture preview in Unreal Engine's Fracture Mode. The collection consists of 22 individual fragments, with a custom emissive molten gold material applied to the internal fracture surfaces.*
 
+### Coordinating Destruction Through Blueprints
+Once a projectile collides with an environmental surface, its impact information is passed into the corresponding destruction Blueprint through the InitializeImpact interface event.
+
+I used this event to coordinate the destruction sequence, allowing individual projectile variants to execute their own visual effects, physics calculations, and gameplay interactions.
+
+External strain is applied to the Geometry Collection to initiate fracturing, while a dedicated explosion field generates the outward forces responsible for scattering debris.
+
+Separating these responsibilities allows me to independently adjust fracture behavior and explosion strength without modifying the projectile's underlying movement and collision logic.
+<img width="1280" height="614" alt="image" src="https://github.com/user-attachments/assets/d7675fb6-d7ea-4e22-a31a-93fa915570fb" />
 
 
 ### Fragment Physics and Debris Management
