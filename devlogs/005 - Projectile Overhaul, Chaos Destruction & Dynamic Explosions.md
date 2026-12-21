@@ -1,7 +1,5 @@
 
 
-https://github.com/user-attachments/assets/1d3df2db-655e-4618-a413-503f31e03f1b
-
 # Projectile Overhaul, Chaos Destruction & Dynamic Explosions
 
 ## Overview
