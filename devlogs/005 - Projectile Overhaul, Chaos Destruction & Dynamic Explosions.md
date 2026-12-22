@@ -93,13 +93,29 @@ I adjusted these properties individually for different projectile variants to ac
 I also implemented automatic debris cleanup to prevent destroyed projectiles from continuously accumulating physics objects throughout a level, particularly in areas where multiple projectile spawners are active simultaneously.
 
 ## Projectile Variants
-- Standard Rock: https://github.com/user-attachments/assets/6887c80c-796c-4c74-adab-8f98af4b1bd9 
+- Standard Rock: 
+
+https://github.com/user-attachments/assets/3617f3a0-0ed1-4f65-aeab-7783732d874c
+
+
   *The Standard Rock projectile shattering on impact, demonstrating Chaos-based destruction, outward debris scattering, Niagara dust effects, and knockback physics.*
-- Flaming Rock: https://github.com/user-attachments/assets/e35f90a2-ea12-4950-98eb-8954d48fd1da
+- Flaming Rock: 
+
+https://github.com/user-attachments/assets/4cc1cd08-3894-4004-a2ed-0b5888bafce8
+
+
   *The Flaming Rock projectile exploding on impact, featuring blue flame effects, larger fractured stone fragments, and stronger outward explosion forces.*
-- Standard Ruin Column: https://github.com/user-attachments/assets/1f24aaa6-73bc-4df4-be6e-16c1bfd455fa
+- Standard Ruin Column:
+
+https://github.com/user-attachments/assets/7af2e3c9-93fb-404d-9451-d1739d13cca8
+
+
 *The Standard Ruin Column shattering on impact, demonstrating Chaos-based fracturing, physics-driven debris scattering, and Niagara dust effects.*
-- Flaming Ruin Column: https://github.com/user-attachments/assets/5e22bd73-fe73-42ab-98a4-84b982bc100b
+- Flaming Ruin Column: 
+
+https://github.com/user-attachments/assets/2b349b91-fcef-4db4-bd57-40789e84cf1f
+
+
   *The Flaming Ruin Column shattering on impact, combining the Standard Ruin Column’s Chaos destruction and debris physics with the Flaming Rock’s blue flame explosion effects.*
 - Gold Rock:  
 
