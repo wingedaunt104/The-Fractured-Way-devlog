@@ -1,7 +1,33 @@
 # The Fractured Way - Changelog
 
 This file tracks development milestones, gameplay systems, improvements, and fixes made during the development of The Fractured Way.
+## December 22, 2026
 
+### Added
+
+- **Projectile Dodge Interface:** Implemented a reusable C++ interface connecting the projectile framework to the character's existing animation-driven invincibility system.
+- **Projectile Immunity Validation:** Developed `ShouldSkipProjectileReaction` to determine whether projectile impacts should apply knockback or lethal reactions.
+- **Impact Immunity Preservation:** Added support for retaining the player's immunity state across deferred projectile destruction events.
+- **Direct-Hit Dodge Protection:** Integrated invincibility checks into the Standard Rock's direct-hit ragdoll logic.
+
+### Improved
+
+- **Dodge Mechanics:** Extended the existing invincibility window to support direct projectile collisions and destruction-based reactions.
+- **Projectile Framework:** Established reusable immunity checks that can be integrated into existing and future projectile variants.
+- **Gameplay Consistency:** Separated initial impact immunity from independently timed secondary explosion checks.
+
+### Fixed
+
+- Resolved an issue causing Chaos Geometry Collection fragments to appear oversized and distorted following changes to projectile spawning.
+- Restored the original destruction actor spawning process while preserving the new dodge immunity functionality.
+- Added safeguards against projectile movement impulses being applied during active dodge immunity.
+
+### Completed
+
+- **C++ and Blueprint Integration:** Successfully connected the existing dodge invincibility state to the projectile immunity interface.
+- **Destruction Scale Correction:** Restored and verified the intended appearance of projectile fragments.
+- **Build Verification:** Successfully compiled the Development Editor Win64 build.
+  
 ## December 20, 2026
 
 ### Added
